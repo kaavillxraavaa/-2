@@ -1,0 +1,33 @@
+body {
+  background-color: #f4f7fa;
+  background-image: url("bg.jpg"); /* сюда впиши название файла-картинки, если захочешь фон-фотку */
+  background-repeat: no-repeat; /* чтобы картинка не повторялась (можно убрать или поставить repeat) */
+  color: #111111;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.category {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #2b5c8f;
+}
+
+h1 {
+  font-family: "Times New Roman", serif;
+  font-size: 28px;
+  text-align: left;
+  color: #000000;
+}
+
+p {
+  text-align: justify;
+  text-indent: 20px;
+}
+
+.lead {
+  font-style: italic;
+}
